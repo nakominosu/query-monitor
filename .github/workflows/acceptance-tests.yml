@@ -53,7 +53,7 @@ jobs:
         key: 8.0-composer-${{ hashFiles('composer.json') }}
 
     - name: Install PHP
-      uses: shivammathur/setup-php@2.7.0
+      uses: shivammathur/setup-php@2.37.1
       with:
         php-version: 8.0
         coverage: none
